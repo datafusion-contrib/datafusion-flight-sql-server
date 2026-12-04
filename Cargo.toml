@@ -17,7 +17,7 @@ repository = "https://github.com/datafusion-contrib/datafusion-flight-sql-server
 arrow-flight = { version = "60.1", features = ["flight-sql"] }
 async-trait = "0.1"
 datafusion = "56.0"
-datafusion-federation = { version = "=0.6.0" }
+datafusion-federation = { version = "=0.6.2" }
 datafusion-substrait = "56.0"
 futures = "0.3"
 tokio = { version = "1.47", features = ["full"] }
